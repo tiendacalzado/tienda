@@ -1,0 +1,102 @@
+{
+ "actualizado": "27/12/2026",
+ "productos": [
+  {
+   "id": 1,
+   "nombre": "Converse plataforma negras",
+   "precio": 8000,
+   "tallas": "35 al 39",
+   "desc": "Caña alta",
+   "cat": "Converse",
+   "img": "f1"
+  },
+  {
+   "id": 2,
+   "nombre": "Tenis gris y blanco",
+   "precio": 20000,
+   "tallas": "41",
+   "desc": "",
+   "cat": "Tenis",
+   "img": "f2"
+  },
+  {
+   "id": 3,
+   "color": 1,
+   "nombre": "Tenis plataforma",
+   "precio": 20000,
+   "tallas": "39 al 44",
+   "desc": "3 colores: negro, negro con gris y blanco",
+   "cat": "Tenis",
+   "img": "f3"
+  },
+  {
+   "id": 4,
+   "color": 1,
+   "nombre": "Tenis Fashion",
+   "precio": 20000,
+   "tallas": "39 al 41",
+   "desc": "3 colores",
+   "cat": "Tenis",
+   "img": "f4"
+  },
+  {
+   "id": 5,
+   "color": 1,
+   "nombre": "Tenis grafiti",
+   "precio": 20000,
+   "tallas": "39 al 41",
+   "desc": "3 colores",
+   "cat": "Tenis",
+   "img": "f5"
+  },
+  {
+   "id": 6,
+   "color": 1,
+   "nombre": "Tenis MVP edición limitada",
+   "precio": 20000,
+   "tallas": "40 al 45",
+   "desc": "Gris y negro",
+   "cat": "Tenis",
+   "img": "f6"
+  },
+  {
+   "id": 7,
+   "color": 1,
+   "nombre": "Tenis REAL",
+   "precio": 20000,
+   "tallas": "40 al 45",
+   "desc": "3 colores",
+   "cat": "Tenis",
+   "img": "f7"
+  },
+  {
+   "id": 8,
+   "color": 1,
+   "nombre": "Tenis con velcro",
+   "precio": 20000,
+   "tallas": "36 al 41 y 40 al 45",
+   "desc": "3 colores",
+   "cat": "Tenis",
+   "img": "f8"
+  },
+  {
+   "id": 9,
+   "color": 1,
+   "nombre": "Tenis clásicos B208",
+   "precio": 20000,
+   "tallas": "36 al 39",
+   "desc": "Blanco, negro y blanco con marrón",
+   "cat": "Tenis",
+   "img": "f9"
+  },
+  {
+   "id": 10,
+   "nombre": "Botas altas blancas",
+   "precio": 18000,
+   "tallas": "40 al 43",
+   "desc": "",
+   "cat": "Botas",
+   "img": "f10"
+  }
+ ]
+}
